@@ -1,0 +1,37 @@
+[
+  {
+    "id": "user1",
+    "videos": [
+      {
+        "id": "v1",
+        "type": "main",
+        "uri": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"
+      },
+      {
+        "id": "v2",
+        "type": "secondary",
+        "uri": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+      },
+      {
+        "id": "v3",
+        "type": "challenge",
+        "uri": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+      }
+    ]
+  },
+  {
+    "id": "user2",
+    "videos": [
+      {
+        "id": "v1",
+        "type": "main",
+        "uri": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"
+      },
+      {
+        "id": "v2",
+        "type": "secondary",
+        "uri": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"
+      }
+    ]
+  }
+]
